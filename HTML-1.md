@@ -6,5 +6,5 @@
 `<head></head>`
 ### thẻ body là thẻ thân của html chứa tất cả các thẻ mà người dùng nhìn thấy
 `<body> </body>`
-thẻ title trong thẻ head sẽ chứa nội dung hiện ra ở trên tab của trình duyệt
+### thẻ title trong thẻ head sẽ chứa nội dung hiện ra ở trên tab của trình duyệt
 `<title>Buổi học đầu tiên về html</title>`

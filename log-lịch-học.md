@@ -6,3 +6,7 @@
 ### buổi số 39 : 24 tháng 5 năm 2020
 ### buổi số 40 : 28 tháng 5 năm 2020
 ### buổi số 41 : 31 tháng 5 năm 2020
+### buổi số 42 : 4 tháng 6 năm 2020
+### buổi số 43 : 7 tháng 6 năm 2020
+### buổi số 44 : 11 tháng 6 năm 2020
+### buổi số 45 : 14 tháng 6 năm 2020
